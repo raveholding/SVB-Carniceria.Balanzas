@@ -23,3 +23,7 @@ Sale de la fuente del Sistema VB (repositorio AlmacenRAVE): `sh tools/demos/buil
 Después, en esta carpeta: `python3 tools/vb_guia.py carniceria index.html` y `python3 tools/vb_post.py .` (cierres de ejemplo, Finanzas oculto, balanza simulada, pie fiscal, cobros y escáner).
 
 Desarrollado por **VINCULAR BUSINESS** · Celular (387) 4484132 · https://www.vincularbusiness.com.ar/ · vincularbusiness@gmail.com · *“Tu idea, en buenas manos.”*
+
+## V27.49 · Botones flotantes ordenados
+- Escanear 📷, Cobros 💸, «Cómo probar la demo» 💡 y el Asistente van en **una sola columna** abajo a la derecha, por encima de la barra inferior del celular y de la barra «Ver ticket y cobrar».
+- En el celular son botones redondos de 44 px; se esconden mientras se desplaza la pantalla y mientras hay un diálogo abierto, y la página deja espacio abajo para que nada quede tapado. En compu el escáner aparece sólo en equipos táctiles.
