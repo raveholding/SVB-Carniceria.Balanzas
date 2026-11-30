@@ -2,7 +2,7 @@
 
 Demo para **carnicerías, pollerías y pescaderías** que venden **por menor y por mayor**, por kilo y con balanza. Misma base que la demo **Mayorista**. Viene armada: no hay que configurar nada para probarla.
 
-**Demo en línea:** https://raveholding.github.io/VB-Demo-Carniceria/ · Usuario **ADMIN** · PIN **1234**
+**Demo en línea:** https://raveholding.github.io/SVB-Carniceria.Balanzas/ · Usuario **ADMIN** · PIN **1234**
 
 ## Lo que muestra
 - **Balanza que se conecta sola:** el sistema reconoce la balanza **Systel o Kretz** por USB o puerto serie (prueba los protocolos y las velocidades solo) y pasa el **peso estable** a la venta, con control anti-duplicado (si no volvió a cero, pregunta). En la demo la balanza está simulada: al tocar un corte por kilo aparece el visor, el peso se estabiliza y entra solo al ticket.
