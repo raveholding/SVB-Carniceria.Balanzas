@@ -1,6 +1,6 @@
 # Carnicería · Pollería · Pescadería · Sistema VB (demo de Vincular Business)
 
-Demo para **carnicerías, pollerías y pescaderías** que venden por kilo con balanza. Viene armada: no hay que configurar nada para probarla.
+Demo para **carnicerías, pollerías y pescaderías** que venden **por menor y por mayor**, por kilo y con balanza. Misma base que la demo **Mayorista**. Viene armada: no hay que configurar nada para probarla.
 
 **Demo en línea:** https://raveholding.github.io/VB-Demo-Carniceria/ · Usuario **ADMIN** · PIN **1234**
 
@@ -9,16 +9,17 @@ Demo para **carnicerías, pollerías y pescaderías** que venden por kilo con ba
 - **Etiquetas de la balanza (EAN-13):** prefijo 20 = peso, 21 = importe, PLU de 5 cifras. Se leen con el lector o con la **cámara del celular (📷)** y el corte entra con su peso. Todos los cortes tienen PLU (vacuno 001xx, cerdo 002xx, pollería 003xx, pescadería 004xx, achuras 005xx, elaborados 006xx).
 - **Vender por kilo, por importe o fraccionado** (¼, ½, ¾, «$ 5.000 de picada»), con unidades (huevos, carbón, chimichurri) y un **combo parrillero** que descuenta cada corte del stock.
 - **Stock en kilos** por corte, mermas, proveedores (frigorífico, avícola y pesquera con deuda y una orden pendiente).
-- **Cuenta corriente** para parrillas, rotiserías y restaurantes, libreta de vecinos, Club de clientes y cupón.
+- **Por mayor:** el precio por kilo baja solo según la cantidad (desde 5 kg, caja de 10 kg y bulto de 20 kg, cobrado por tramos) para cualquier cliente.
+- **Clientes mayoristas con CUIT** (parrillas, rotiserías, restaurantes, hotel y una carnicería de reventa) con **cuenta corriente**, plazo y **límite de crédito** (si se pasa, pide autorización); libreta para vecinos, Club de clientes y cupón.
 - **Caja y cierres:** 5 semanas de ventas con un cierre sellado por día.
 - **Tienda online** para pedir por kilo (100 g, 250 g, 500 g, 1 kg), con pie fiscal, Data Fiscal de ARCA y botón de arrepentimiento.
 - Aviso por voz y notificación de **transferencias acreditadas**.
-- Plan **VB Esencial**. Sin Finanzas ni Contabilidad (se habilitan si el cliente los pide).
+- Plan **VB Mayorista**. Sin Finanzas ni Contabilidad (se habilitan si el cliente los pide).
 
 **Antes de cada presentación:** «↺ Reiniciar demo» borra lo cargado y vuelve a los ejemplos, fechados hoy.
 
 ## Cómo se compila
-Sale de la fuente del Sistema VB (repositorio AlmacenRAVE): `sh tools/demos/build-demos.sh <salida> carniceria` (perfil `kini`, `DEMO_CATALOGO=carniceria`, con `QA=1 POS3=1`).
+Sale de la fuente del Sistema VB (repositorio AlmacenRAVE): `sh tools/demos/build-demos.sh <salida> carniceria` (perfil `kini`, `DEMO_CATALOGO=carniceria`, `DEMO_CANAL=both`, plan mayorista, con `QA=1 POS3=1`).
 Después, en esta carpeta: `python3 tools/vb_guia.py carniceria index.html` y `python3 tools/vb_post.py .` (cierres de ejemplo, Finanzas oculto, balanza simulada, pie fiscal, cobros y escáner).
 
 Desarrollado por **VINCULAR BUSINESS** · Celular (387) 4484132 · https://www.vincularbusiness.com.ar/ · vincularbusiness@gmail.com · *“Tu idea, en buenas manos.”*

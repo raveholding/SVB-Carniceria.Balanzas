@@ -8,7 +8,8 @@ G={
    'Entrá como administrador: «Acceso», usuario <b>ADMIN</b>, PIN <b>1234</b>.',
    'En <b>Vender</b> tocá un corte que se vende por kilo: la <b>balanza</b> pasa el peso sola y el importe se calcula al instante. Sin balanza conectada, probá con <b>Periféricos → Balanza simulada</b>.',
    'Escaneá la <b>etiqueta de la balanza</b> (EAN-13 con PLU y peso) con el lector o con la cámara del celular (📷) y el corte entra con su peso.',
-   'Mirá <b>Stock</b> en kilos, la <b>cuenta corriente</b> de parrillas y rotiserías, la <b>Caja</b> con sus cierres y la <b>tienda online</b> para pedir por kilo.'],cfg='#panel/vender',acc='#acceso'),
+   '<b>Por mayor:</b> cargá 10 kg de un corte y el precio baja solo (desde 5 kg, caja de 10 kg y bulto de 20 kg). Elegí una parrilla o un restaurante para vender a <b>cuenta corriente</b> con plazo y límite.',
+   'Mirá <b>Stock</b> en kilos, <b>Proveedores</b> (frigorífico, avícola y pesquera), la <b>Caja</b> con sus cierres y la <b>tienda online</b> para pedir por kilo.'],cfg='#panel/vender',acc='#acceso'),
  'mostrador':dict(rubro='comercios de mostrador',pasos=[
    'Entrá como administrador: «Acceso», usuario <b>ADMIN</b>, PIN <b>1234</b>.',
    'En <b>Configuración → Negocio</b> ves el modelo de negocio y los datos del comercio. En <b>Adicionales para tu negocio</b> están los módulos que se suman.',
