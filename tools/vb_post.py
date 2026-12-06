@@ -18,8 +18,8 @@ rep("if(typeof UX_SEC_OF==='object'){['depositos','inventariof'","if(typeof UX_S
 CSS='<style id="vb-post-css">@media(max-width:560px){#as-open{font-size:0!important;padding:.45rem .65rem!important;min-width:0}#as-open::before{content:"✨";font-size:1.1rem}}</style>'
 if 'vb-post-css' not in s: s=s.replace('</head>',CSS+'</head>',1)
 sf=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'sin_finanzas.js'),encoding='utf8').read()
-if 'vb-sin-fin' not in s:
-    i=s.rfind('</body>');s=s[:i]+'<script id="vb-sin-fin">'+sf+'</script>\n'+s[i:]
+# V27.64 · Finanzas es un módulo de los planes Pro y Total (lo maneja p50-vb-final): ya no se oculta en la demo
+if 'vb-sin-fin' in s: s=s[:s.find('<script id="vb-sin-fin">')]+s[s.find('</script>',s.find('<script id="vb-sin-fin">'))+10:]
 if 'vb-seed-cierres' in s: s=s[:s.find('<script id="vb-seed-cierres">')]+s[s.find('</script>',s.find('<script id="vb-seed-cierres">'))+10:]
 seed=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'seed_cierres.js'),encoding='utf8').read()
 i=s.rfind('</body>');s=s[:i]+'<script id="vb-seed-cierres">'+seed+'</script>\n'+s[i:]
