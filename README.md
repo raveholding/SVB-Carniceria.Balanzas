@@ -52,3 +52,6 @@ Desarrollado por **VINCULAR BUSINESS** · Celular (387) 4484132 · https://www.v
 - **Planes Base · Crecer · Pro · Total** (como la web). Launch pad, Centro inteligente, Estudio de diseño, Cartelera TV, Notificaciones push y Finanzas sólo en Pro y Total; Portero y seguridad opcional desde Pro; asistente de voz e IA sólo en Total. «Módulos» muestra una vista previa de cada plan.
 - **Al entrar se elige el rubro** y la demo se arma con sus productos y ejemplos («Cambiar rubro» en el ingreso y en Configuración → Negocio).
 - Se arma con `sh tools/demos/armar-demos.sh <salida>` en AlmacenRAVE.
+
+## V27.65 · frente de la tienda online según el rubro (06/12/2026)
+- La tienda pública abre con un frente moderno hecho para el rubro elegido: barra con la marca, portada con colores y textos del rubro, beneficios, «Comprá por categoría», «Lo más pedido» con Agregar, «Cómo comprar» y pie con contacto. Abajo sigue la tienda de siempre (mismo carrito y pedido por WhatsApp).
