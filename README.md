@@ -55,3 +55,6 @@ Desarrollado por **VINCULAR BUSINESS** · Celular (387) 4484132 · https://www.v
 
 ## V27.65 · frente de la tienda online según el rubro (06/12/2026)
 - La tienda pública abre con un frente moderno hecho para el rubro elegido: barra con la marca, portada con colores y textos del rubro, beneficios, «Comprá por categoría», «Lo más pedido» con Agregar, «Cómo comprar» y pie con contacto. Abajo sigue la tienda de siempre (mismo carrito y pedido por WhatsApp).
+
+## V27.76 · misma estética que Almacén RAVE (19/12/2026)
+- Rearmada desde la fuente única de AlmacenRAVE (`sh tools/demos/armar-demos.sh` en AlmacenRAVE): barra lateral oscura también en tema claro, listas nuevas, Vender con cantidad, Periféricos, acceso por doble clic en el logo y sin Centro Inteligente, todo ya incluido en la compilación (no hace falta `tools/vb_v2.py`).
